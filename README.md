@@ -28,4 +28,4 @@ Ready to take control of your risk management? Get the latest version of the app
 👉 **[Download the latest release from the Releases page](../../releases)**
 
 Simply download the executable for your platform, launch the application, and use the provided trial key to get started immediately.
-                             
+                              
